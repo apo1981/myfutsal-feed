@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "seasonId": "2026-27",
   "competitionName": "Primera División de fútbol sala",
-  "updatedAt": "2026-11-24T16:05:15Z",
+  "updatedAt": "2026-11-29T18:27:16Z",
   "teams": [
     {
       "id": "jimbee-cartagena",
@@ -1712,11 +1712,14 @@
               "status": "scheduled",
               "kickoff": {
                 "date": "2026-12-15",
-                "time": null
+                "time": "2026-12-15T19:30:00Z"
               },
               "score": null,
               "decidedBy": null,
-              "note": null
+              "note": null,
+              "broadcasters": [
+                "DAZN España"
+              ]
             },
             {
               "id": "a11-02",
@@ -1724,12 +1727,15 @@
               "awayTeamId": "elpozo-murcia",
               "status": "scheduled",
               "kickoff": {
-                "date": "2026-12-15",
-                "time": null
+                "date": "2026-12-16",
+                "time": "2026-12-16T19:30:00Z"
               },
               "score": null,
               "decidedBy": null,
-              "note": null
+              "note": null,
+              "broadcasters": [
+                "DAZN España"
+              ]
             },
             {
               "id": "a11-03",
@@ -1737,12 +1743,15 @@
               "awayTeamId": "palma-futsal",
               "status": "scheduled",
               "kickoff": {
-                "date": "2026-12-06",
-                "time": null
+                "date": "2026-12-05",
+                "time": "2026-12-05T19:30:00Z"
               },
               "score": null,
               "decidedBy": null,
-              "note": null
+              "note": null,
+              "broadcasters": [
+                "DAZN España"
+              ]
             },
             {
               "id": "a11-04",
@@ -1750,12 +1759,15 @@
               "awayTeamId": "o-parrulo-ferrol",
               "status": "scheduled",
               "kickoff": {
-                "date": "2026-12-06",
-                "time": null
+                "date": "2026-12-04",
+                "time": "2026-12-04T20:15:00Z"
               },
               "score": null,
               "decidedBy": null,
-              "note": null
+              "note": null,
+              "broadcasters": [
+                "DAZN España"
+              ]
             },
             {
               "id": "a11-05",
@@ -1763,12 +1775,15 @@
               "awayTeamId": "fs-garcia",
               "status": "scheduled",
               "kickoff": {
-                "date": "2026-12-06",
-                "time": null
+                "date": "2026-12-05",
+                "time": "2026-12-05T17:45:00Z"
               },
               "score": null,
               "decidedBy": null,
-              "note": null
+              "note": null,
+              "broadcasters": [
+                "DAZN España"
+              ]
             },
             {
               "id": "a11-06",
@@ -1776,12 +1791,16 @@
               "awayTeamId": "quesos-el-hidalgo-manzanares",
               "status": "scheduled",
               "kickoff": {
-                "date": "2026-12-06",
-                "time": null
+                "date": "2026-12-05",
+                "time": "2026-12-05T13:30:00Z"
               },
               "score": null,
               "decidedBy": null,
-              "note": null
+              "note": null,
+              "broadcasters": [
+                "Teledeporte",
+                "DAZN España"
+              ]
             },
             {
               "id": "a11-07",
@@ -1789,12 +1808,15 @@
               "awayTeamId": "servigroup-peniscola",
               "status": "scheduled",
               "kickoff": {
-                "date": "2026-12-06",
-                "time": null
+                "date": "2026-12-04",
+                "time": "2026-12-04T18:30:00Z"
               },
               "score": null,
               "decidedBy": null,
-              "note": null
+              "note": null,
+              "broadcasters": [
+                "DAZN España"
+              ]
             },
             {
               "id": "a11-08",
@@ -1802,12 +1824,15 @@
               "awayTeamId": "wanapix-sala-10",
               "status": "scheduled",
               "kickoff": {
-                "date": "2026-12-06",
-                "time": null
+                "date": "2026-12-05",
+                "time": "2026-12-05T16:00:00Z"
               },
               "score": null,
               "decidedBy": null,
-              "note": null
+              "note": null,
+              "broadcasters": [
+                "DAZN España"
+              ]
             }
           ]
         },
