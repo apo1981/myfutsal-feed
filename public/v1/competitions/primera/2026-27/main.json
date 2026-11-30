@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "seasonId": "2026-27",
   "competitionName": "Primera División de fútbol sala",
-  "updatedAt": "2026-11-29T18:27:16Z",
+  "updatedAt": "2026-11-30T11:11:19Z",
   "teams": [
     {
       "id": "jimbee-cartagena",
@@ -1572,12 +1572,15 @@
               "id": "a10-01",
               "homeTeamId": "fs-garcia",
               "awayTeamId": "osasuna-magna",
-              "status": "scheduled",
+              "status": "finished",
               "kickoff": {
                 "date": "2026-11-27",
                 "time": "2026-11-27T20:15:00Z"
               },
-              "score": null,
+              "score": {
+                "home": 4,
+                "away": 3
+              },
               "decidedBy": null,
               "note": null,
               "broadcasters": [
@@ -1588,12 +1591,15 @@
               "id": "a10-02",
               "homeTeamId": "inter-jp-financial",
               "awayTeamId": "noia-portus-apostoli",
-              "status": "scheduled",
+              "status": "finished",
               "kickoff": {
                 "date": "2026-11-29",
                 "time": "2026-11-29T12:00:00Z"
               },
-              "score": null,
+              "score": {
+                "home": 5,
+                "away": 1
+              },
               "decidedBy": null,
               "note": null,
               "broadcasters": [
@@ -1604,12 +1610,15 @@
               "id": "a10-03",
               "homeTeamId": "jaen-paraiso-interior",
               "awayTeamId": "wanapix-sala-10",
-              "status": "scheduled",
+              "status": "finished",
               "kickoff": {
                 "date": "2026-11-29",
                 "time": "2026-11-29T16:00:00Z"
               },
-              "score": null,
+              "score": {
+                "home": 7,
+                "away": 0
+              },
               "decidedBy": null,
               "note": null,
               "broadcasters": [
@@ -1620,12 +1629,15 @@
               "id": "a10-04",
               "homeTeamId": "quesos-el-hidalgo-manzanares",
               "awayTeamId": "barca",
-              "status": "scheduled",
+              "status": "finished",
               "kickoff": {
                 "date": "2026-11-28",
                 "time": "2026-11-28T12:00:00Z"
               },
-              "score": null,
+              "score": {
+                "home": 2,
+                "away": 7
+              },
               "decidedBy": null,
               "note": null,
               "broadcasters": [
@@ -1638,12 +1650,15 @@
               "id": "a10-05",
               "homeTeamId": "palma-futsal",
               "awayTeamId": "vina-albali-valdepenas",
-              "status": "scheduled",
+              "status": "finished",
               "kickoff": {
                 "date": "2026-11-27",
                 "time": "2026-11-27T18:30:00Z"
               },
-              "score": null,
+              "score": {
+                "home": 5,
+                "away": 1
+              },
               "decidedBy": null,
               "note": null,
               "broadcasters": [
@@ -1654,12 +1669,15 @@
               "id": "a10-06",
               "homeTeamId": "o-parrulo-ferrol",
               "awayTeamId": "cordoba-patrimonio",
-              "status": "scheduled",
+              "status": "finished",
               "kickoff": {
                 "date": "2026-11-28",
                 "time": "2026-11-28T19:30:00Z"
               },
-              "score": null,
+              "score": {
+                "home": 4,
+                "away": 1
+              },
               "decidedBy": null,
               "note": null,
               "broadcasters": [
@@ -1670,12 +1688,15 @@
               "id": "a10-07",
               "homeTeamId": "servigroup-peniscola",
               "awayTeamId": "jimbee-cartagena",
-              "status": "scheduled",
+              "status": "finished",
               "kickoff": {
                 "date": "2026-11-28",
                 "time": "2026-11-28T17:45:00Z"
               },
-              "score": null,
+              "score": {
+                "home": 3,
+                "away": 2
+              },
               "decidedBy": null,
               "note": null,
               "broadcasters": [
@@ -1686,12 +1707,15 @@
               "id": "a10-08",
               "homeTeamId": "elpozo-murcia",
               "awayTeamId": "sur-seed-el-ejido",
-              "status": "scheduled",
+              "status": "finished",
               "kickoff": {
                 "date": "2026-11-28",
                 "time": "2026-11-28T16:00:00Z"
               },
-              "score": null,
+              "score": {
+                "home": 4,
+                "away": 5
+              },
               "decidedBy": null,
               "note": null,
               "broadcasters": [
