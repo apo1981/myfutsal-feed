@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "seasonId": "2026-27",
   "competitionName": "Primera División de fútbol sala",
-  "updatedAt": "2026-11-30T11:11:19Z",
+  "updatedAt": "2026-12-06T10:57:46Z",
   "teams": [
     {
       "id": "jimbee-cartagena",
@@ -1765,12 +1765,15 @@
               "id": "a11-03",
               "homeTeamId": "cordoba-patrimonio",
               "awayTeamId": "palma-futsal",
-              "status": "scheduled",
+              "status": "finished",
               "kickoff": {
                 "date": "2026-12-05",
                 "time": "2026-12-05T19:30:00Z"
               },
-              "score": null,
+              "score": {
+                "home": 3,
+                "away": 5
+              },
               "decidedBy": null,
               "note": null,
               "broadcasters": [
@@ -1781,12 +1784,15 @@
               "id": "a11-04",
               "homeTeamId": "sur-seed-el-ejido",
               "awayTeamId": "o-parrulo-ferrol",
-              "status": "scheduled",
+              "status": "finished",
               "kickoff": {
                 "date": "2026-12-04",
                 "time": "2026-12-04T20:15:00Z"
               },
-              "score": null,
+              "score": {
+                "home": 4,
+                "away": 3
+              },
               "decidedBy": null,
               "note": null,
               "broadcasters": [
@@ -1797,12 +1803,15 @@
               "id": "a11-05",
               "homeTeamId": "inter-jp-financial",
               "awayTeamId": "fs-garcia",
-              "status": "scheduled",
+              "status": "finished",
               "kickoff": {
                 "date": "2026-12-05",
                 "time": "2026-12-05T17:45:00Z"
               },
-              "score": null,
+              "score": {
+                "home": 7,
+                "away": 0
+              },
               "decidedBy": null,
               "note": null,
               "broadcasters": [
@@ -1813,12 +1822,15 @@
               "id": "a11-06",
               "homeTeamId": "noia-portus-apostoli",
               "awayTeamId": "quesos-el-hidalgo-manzanares",
-              "status": "scheduled",
+              "status": "finished",
               "kickoff": {
                 "date": "2026-12-05",
                 "time": "2026-12-05T13:30:00Z"
               },
-              "score": null,
+              "score": {
+                "home": 3,
+                "away": 4
+              },
               "decidedBy": null,
               "note": null,
               "broadcasters": [
@@ -1830,12 +1842,15 @@
               "id": "a11-07",
               "homeTeamId": "osasuna-magna",
               "awayTeamId": "servigroup-peniscola",
-              "status": "scheduled",
+              "status": "finished",
               "kickoff": {
                 "date": "2026-12-04",
                 "time": "2026-12-04T18:30:00Z"
               },
-              "score": null,
+              "score": {
+                "home": 3,
+                "away": 3
+              },
               "decidedBy": null,
               "note": null,
               "broadcasters": [
@@ -1846,12 +1861,15 @@
               "id": "a11-08",
               "homeTeamId": "vina-albali-valdepenas",
               "awayTeamId": "wanapix-sala-10",
-              "status": "scheduled",
+              "status": "finished",
               "kickoff": {
                 "date": "2026-12-05",
                 "time": "2026-12-05T16:00:00Z"
               },
-              "score": null,
+              "score": {
+                "home": 7,
+                "away": 4
+              },
               "decidedBy": null,
               "note": null,
               "broadcasters": [
